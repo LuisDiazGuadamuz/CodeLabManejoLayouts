@@ -1,0 +1,20 @@
+<resources>
+    <string name="hint_full_name">Nombre completo</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="user_name_default">Felipe Diaz</string>
+    <string name="user_bio_default">Ingeniero de Software apasionado por Android.</string>
+    <string name="btn_edit_profile">Editar Perfil</string>
+    <string name="desc_back_button">Atrás</string>
+    <string name="desc_profile_picture">Foto de perfil</string>
+    <string name="dashboard_welcome">Hola, Usuario!</string>
+    <string name="nav_profile">Mi Perfil</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="app_name">LayoutsApp </string>
+    <string name="welcome_text">Hola, Usuario </string>
+    <string name="btn_login">Iniciar Sesión </string>
+    <dimen name="padding_default">16dp </dimen>
+    <dimen name="text_title">24sp </dimen>
+</resources>
